@@ -7,7 +7,7 @@ import { FaHome, FaCog, FaHeadphones, FaQuestionCircle, FaUserCircle, FaStar, } 
 
 import { Layout } from '../../layouts';
 import { VerticalMultiLevelNavbar } from '../../components/Menu/Menu';
-import menuItems from '../../data/menu.json';
+import menuItems from '../../data/menuItems.js';
 import { getMenu } from '../../data/menu.js';
 // import { setNestedValue } from '../../lib/Helpers.js';
 import BreadcrumbControl from '../../components/BreadcrumbControl/BreadcrumbControl';

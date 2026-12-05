@@ -12,7 +12,7 @@ import { Logo } from './lib/Illustrations';
 import Details from './data/details.json';
 import { HorizontalMultiLevelNavbar } from './components/Menu/Menu';
 import { useWindowWidth, setNestedValue } from './lib/Helpers'
-import menuItems from './data/menu.json';
+import menuItems from './data/menuItems.js';
 import { getMenu } from './data/menu.js';
 
 import { Dashboard, Settings, ImportExport, Feedback, FreeVsPro, Tools, LogsTable } from './pages';

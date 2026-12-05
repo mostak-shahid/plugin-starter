@@ -8,7 +8,7 @@ import { FaTelegramPlane } from "react-icons/fa";
 import { Layout } from '../layouts';
 import {PageInfo} from '../components';
 import {OnlineSurvey, OnlineSurveyDark} from '../lib/Illustrations';
-import menuItems from '../data/menu.json';
+import menuItems from '../data/menuItems.js';
 import ToastControl from "../components/ToastControl/ToastControl";
 import BreadcrumbControl from "../components/BreadcrumbControl/BreadcrumbControl";
 const Feedback = () => {

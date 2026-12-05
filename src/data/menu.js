@@ -1,4 +1,4 @@
-import menuData from './menu.json';
+import menuData from './menuItems.js';
 
 function injectMenu(menu, item) {
     // Create deep copy of menu to avoid mutation

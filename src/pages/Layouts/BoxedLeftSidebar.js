@@ -5,7 +5,7 @@ import {Card, Button, Nav, Badge} from 'react-bootstrap';
 import { FaHome, FaColumns, FaCog, FaComment, FaCrown, FaHeadphones, FaQuestionCircle, FaUserCircle, FaStar } from "react-icons/fa";
 import { Layout } from '../../layouts';
 import {VerticalMultiLevelNavbar} from '../../components/Menu/Menu';
-import menuItems from '../../data/menu.json';
+import menuItems from '../../data/menuItems.js';
 import { getMenu } from '../../data/menu.js';
 import Details from '../../data/details.json';
 import { Logo } from '../../lib/Illustrations';

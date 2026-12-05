@@ -1,4 +1,4 @@
-[    
+const menuItems = [    
     { "itemKey": "inputs", "text": "Inputs", "url": "/settings/inputs/",
         "items": [            
             {
@@ -65,3 +65,4 @@
         "url": "/feedback"
     }
 ]
+export default menuItems;
