@@ -13,7 +13,7 @@ class Tools
 
 	public function __construct()
 	{
-		$this->options = Utils::plugin_starter_get_option();
+		$this->options = get_option('plugin_starter_options');
         // error_log($this->options['utilities']['tools']['hide_plugin']);
         if (isset($this->options['utilities']['tools']['hide_plugin']) && $this->options['utilities']['tools']['hide_plugin'] == 1) {
             // Hide plugin from plugins list
