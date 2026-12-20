@@ -77,7 +77,7 @@ if ( defined( 'WP_CLI' ) && WP_CLI && file_exists( plugin_dir_path( __FILE__ ) .
 }
 
 
-function run_plugin_starter() {
+function plugin_starter_run() {
     new \MosPress\PluginStarter\Plugin();
 }
-add_action('plugins_loaded', 'run_plugin_starter');
+add_action('plugins_loaded', 'plugin_starter_run');
